@@ -1,0 +1,22 @@
+* ```css
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  margin: 20px;
+}
+
+header {
+  text-align: center;
+  color: green;
+}
+
+blockquote {
+  font-style: italic;
+}
+
+footer {
+  color: #555555;
+  background-color: #FFFFFF;
+  text-align: center;
+}
+```
